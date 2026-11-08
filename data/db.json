@@ -1,0 +1,122 @@
+{
+  "projects": [
+    {
+      "id": "KDS-001",
+      "tgl": "2026-11-02",
+      "nama": "Servis Laptop Lenovo ThinkPad",
+      "layanan": "Hardware",
+      "pic": "Rizky",
+      "klien": "Bapak Andi",
+      "wa": "6281234567890",
+      "biaya": 750000,
+      "bayar": "Lunas",
+      "status": "Selesai / Closing",
+      "input": "Laptop mati total, tidak mau menyala sama sekali",
+      "diagnosis": "Kerusakan modul power + thermal paste kering total, suhu idle 95C",
+      "output": "Laptop normal kembali, boot 12 detik, suhu idle 45C",
+      "reportTeknisi": "Ganti IC power, ganti thermal paste, bersihkan kipas & heatsink, uji stress test 2 jam lancar",
+      "garansiNum": 3,
+      "garansiUnit": "bulan",
+      "garansiAkhir": "2027-02-02",
+      "fotoIn": [],
+      "fotoOut": [],
+      "signature": null
+    },
+    {
+      "id": "KDS-002",
+      "tgl": "2026-11-03",
+      "nama": "Instalasi POS Toko Berkah",
+      "layanan": "Software",
+      "pic": "Dina",
+      "klien": "Toko Berkah",
+      "wa": "6289876543210",
+      "biaya": 500000,
+      "bayar": "DP",
+      "status": "Sedang Dikerjakan",
+      "input": "Minta aplikasi kasir + printer struk terpasang",
+      "diagnosis": "Sistem lama korup, database lama masih bisa diselamatkan",
+      "output": "",
+      "reportTeknisi": "Migrasi data barang (1.240 item) selesai, uji cetak struk OK",
+      "garansiNum": 1,
+      "garansiUnit": "bulan",
+      "garansiAkhir": "",
+      "fotoIn": [],
+      "fotoOut": []
+    },
+    {
+      "id": "KDS-003",
+      "tgl": "2026-11-04",
+      "nama": "Desain Banner & Cetak",
+      "layanan": "DLL",
+      "pic": "Sinta",
+      "klien": "Cafe Senja",
+      "wa": "6281112223344",
+      "biaya": 300000,
+      "bayar": "Belum Bayar",
+      "status": "Baru Masuk",
+      "input": "Banner outdoor 3x1m + desain ulang logo",
+      "diagnosis": "",
+      "output": "",
+      "reportTeknisi": "",
+      "garansiNum": 0,
+      "garansiUnit": "bulan",
+      "garansiAkhir": "",
+      "fotoIn": [],
+      "fotoOut": []
+    }
+  ],
+  "transactions": [
+    {
+      "id": "TRX-001",
+      "tgl": "2026-11-02",
+      "jenis": "Uang Masuk",
+      "kategori": "Hardware",
+      "nominal": 750000,
+      "pic": "Rizky",
+      "ket": "Pembayaran lunas KDS-001 \u2014 Servis Laptop Lenovo ThinkPad"
+    },
+    {
+      "id": "TRX-002",
+      "tgl": "2026-11-03",
+      "jenis": "Uang Keluar",
+      "kategori": "Operasional",
+      "nominal": 150000,
+      "pic": "Rizky",
+      "ket": "KDS-001 Beli thermal paste & IC power"
+    },
+    {
+      "id": "TRX-003",
+      "tgl": "2026-11-04",
+      "jenis": "Uang Masuk",
+      "kategori": "Software",
+      "nominal": 250000,
+      "pic": "Dina",
+      "ket": "DP 50% KDS-002 Instalasi POS"
+    },
+    {
+      "id": "TRX-004",
+      "tgl": "2026-10-20",
+      "jenis": "Uang Masuk",
+      "kategori": "DLL",
+      "nominal": 400000,
+      "pic": "Sinta",
+      "ket": "Proyek desain lama (contoh histori)"
+    }
+  ],
+  "counters": {
+    "project": 4,
+    "trx": 5
+  },
+  "users": [
+    {
+      "username": "superadmin",
+      "role": "superadmin",
+      "created": "2026-11-07"
+    },
+    {
+      "username": "admin",
+      "role": "admin",
+      "created": "2026-11-07"
+    }
+  ]
+}

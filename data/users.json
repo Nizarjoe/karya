@@ -1,0 +1,32 @@
+[
+  {
+    "username": "superadmin",
+    "role": "superadmin",
+    "created": "2026-11-06"
+  },
+  {
+    "username": "admin",
+    "role": "admin",
+    "created": "2026-11-06"
+  },
+  {
+    "username": "jamal",
+    "role": "admin",
+    "created": "2026-11-06"
+  },
+  {
+    "username": "teknisi1",
+    "role": "anggota",
+    "created": "2026-11-07"
+  },
+  {
+    "username": "timmedsos",
+    "role": "medsos",
+    "created": "2026-11-07"
+  },
+  {
+    "username": "pelanggan1",
+    "role": "customer",
+    "created": "2026-11-07"
+  }
+]
