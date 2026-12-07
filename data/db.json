@@ -65,44 +65,7 @@
       "fotoOut": []
     }
   ],
-  "transactions": [
-    {
-      "id": "TRX-001",
-      "tgl": "2026-11-02",
-      "jenis": "Uang Masuk",
-      "kategori": "Hardware",
-      "nominal": 750000,
-      "pic": "Rizky",
-      "ket": "Pembayaran lunas KDS-001 \u2014 Servis Laptop Lenovo ThinkPad"
-    },
-    {
-      "id": "TRX-002",
-      "tgl": "2026-11-03",
-      "jenis": "Uang Keluar",
-      "kategori": "Operasional",
-      "nominal": 150000,
-      "pic": "Rizky",
-      "ket": "KDS-001 Beli thermal paste & IC power"
-    },
-    {
-      "id": "TRX-003",
-      "tgl": "2026-11-04",
-      "jenis": "Uang Masuk",
-      "kategori": "Software",
-      "nominal": 250000,
-      "pic": "Dina",
-      "ket": "DP 50% KDS-002 Instalasi POS"
-    },
-    {
-      "id": "TRX-004",
-      "tgl": "2026-10-20",
-      "jenis": "Uang Masuk",
-      "kategori": "DLL",
-      "nominal": 400000,
-      "pic": "Sinta",
-      "ket": "Proyek desain lama (contoh histori)"
-    }
-  ],
+  "transactions": [],
   "counters": {
     "project": 4,
     "trx": 5
